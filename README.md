@@ -173,7 +173,6 @@ Logging is configured once in `logging_config.py` and shared by every module thr
 ## ⚠️ Known Limitations
 
 - **No persistence.** Data is stored in memory only, so all records are lost when the program exits.
-- **No input validation for names or classes.** Empty values are accepted.
 - **Single user, single session.** There is no database or concurrency handling.
 
 ---
