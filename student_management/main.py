@@ -35,7 +35,13 @@ def main():
         # Add Student
         if choice == "1":
 
-            name = input("Enter student name: ")
+            name = input("Enter student name: ").strip()
+
+            if not name:
+                logger.error("Invalid name entered")
+                print("Please enter a valid name!")
+                continue
+                
 
             try:
                 age = int(input("Enter student age: "))
