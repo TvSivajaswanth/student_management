@@ -210,6 +210,6 @@ This project is licensed under the **MIT License**. Add a `LICENSE` file to the 
 ## 👤 Author
 
 **Your Name**
-GitHub: [@your-username](https://github.com/TvSivajaswanth)
+GitHub: [@TvSivajaswanth](https://github.com/TvSivajaswanth)
 
 ⭐ If you found this project useful, consider giving it a star!
