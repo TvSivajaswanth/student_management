@@ -100,7 +100,7 @@ python --version
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/student-management-system.git
+git clone https://github.com/TvSivajaswanth/student_management.git
 
 # 2. Move into the project folder
 cd student-management-system
